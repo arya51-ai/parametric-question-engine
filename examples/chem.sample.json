@@ -1,0 +1,123 @@
+[
+  {
+    "id": "chem_eng_00001",
+    "topic": "Stoichiometry",
+    "subtopic": "Mass-Mass Stoichiometry",
+    "difficulty": "hard",
+    "question": "For the reaction CaCO3 → CaO + CO2, how many grams of CO₂ are produced from 100.09 g of CaCO₃?",
+    "options": [
+      "A. 88.02 g",
+      "B. 1 g",
+      "C. 100.09 g",
+      "D. 44.01 g",
+      "E. 227.63 g"
+    ],
+    "correct": "D",
+    "explanation": "100.09 g ÷ 100.09 g/mol = 1 mol CaCO₃; × mole ratio 1/1 = 1 mol CO₂; × 44.01 g/mol = 44.01 g. Using a 1:1 ratio gives 44.01 g.",
+    "tags": [
+      "stoichiometry",
+      "mass-mass"
+    ]
+  },
+  {
+    "id": "chem_eng_00002",
+    "topic": "Stoichiometry",
+    "subtopic": "Mole Conversions",
+    "difficulty": "medium",
+    "question": "How many molecules are in 69.11 g of K₂CO₃? (molar mass = 138.21 g/mol)",
+    "options": [
+      "A. 6 × 10²³ molecules",
+      "B. 8.3 × 10⁻²⁵ molecules",
+      "C. 3 × 10²³ molecules",
+      "D. 5 × 10⁻¹ molecules",
+      "E. 4.2 × 10²⁵ molecules"
+    ],
+    "correct": "C",
+    "explanation": "69.11 g ÷ 138.21 g/mol = 0.5 mol; × 6 × 10²³ = 3 × 10²³ molecules. Skipping the ÷ molar mass (treating grams as moles) gives 4.2 × 10²⁵.",
+    "tags": [
+      "stoichiometry",
+      "mole-conversion"
+    ]
+  },
+  {
+    "id": "chem_eng_00003",
+    "topic": "Acids & Bases",
+    "subtopic": "pH / pOH (Strong)",
+    "difficulty": "medium",
+    "question": "What is the pH of a solution with [OH⁻] = 1 × 10⁻³ M?",
+    "options": [
+      "A. 12",
+      "B. 17",
+      "C. 3",
+      "D. 10",
+      "E. 11"
+    ],
+    "correct": "E",
+    "explanation": "pOH = −log[OH⁻] = 3; pH = 14 − pOH = 14 − 3 = 11. Stopping at pOH (3) is the trap.",
+    "tags": [
+      "acids-bases",
+      "pH"
+    ]
+  },
+  {
+    "id": "chem_eng_00001",
+    "topic": "Stoichiometry",
+    "subtopic": "Mass-Mass Stoichiometry",
+    "difficulty": "hard",
+    "question": "For the reaction CaCO3 → CaO + CO2, how many grams of CO₂ are produced from 100.09 g of CaCO₃?",
+    "options": [
+      "A. 88.02 g",
+      "B. 1 g",
+      "C. 100.09 g",
+      "D. 44.01 g",
+      "E. 227.63 g"
+    ],
+    "correct": "D",
+    "explanation": "100.09 g ÷ 100.09 g/mol = 1 mol CaCO₃; × mole ratio 1/1 = 1 mol CO₂; × 44.01 g/mol = 44.01 g. Using a 1:1 ratio gives 44.01 g.",
+    "tags": [
+      "stoichiometry",
+      "mass-mass"
+    ]
+  },
+  {
+    "id": "chem_eng_00004",
+    "topic": "Solutions",
+    "subtopic": "Molarity & Dilution",
+    "difficulty": "hard",
+    "question": "How much water must be added to 0.5 L of 5 M solution to dilute it to 2 M?",
+    "options": [
+      "A. 0.75 L",
+      "B. 2.5 L",
+      "C. 5 L",
+      "D. 0.25 L",
+      "E. 1.25 L"
+    ],
+    "correct": "A",
+    "explanation": "M₁V₁ = M₂V₂ → V₂ = (5)(0.5)/2 = 1.25 L total. Water added = V₂ − V₁ = 1.25 − 0.5 = 0.75 L. Reporting the final volume (1.25 L) forgets to subtract the original.",
+    "tags": [
+      "solutions",
+      "molarity",
+      "dilution"
+    ]
+  },
+  {
+    "id": "chem_eng_00005",
+    "topic": "Acids & Bases",
+    "subtopic": "pH / pOH (Strong)",
+    "difficulty": "hard",
+    "question": "What is the pH of a 0.5 M solution of Ca(OH)₂?",
+    "options": [
+      "A. 14",
+      "B. 15",
+      "C. 13.7",
+      "D. 0",
+      "E. 13"
+    ],
+    "correct": "A",
+    "explanation": "Ca(OH)₂ gives 2 OH⁻ per formula: [OH⁻] = 0.5 × 2 = 1 M. pOH = 0, pH = 14 − 0 = 14. Forgetting the ×2 is the trap.",
+    "tags": [
+      "acids-bases",
+      "pH"
+    ]
+  }
+]

@@ -1,0 +1,127 @@
+[
+  {
+    "id": "qr_eng_00001",
+    "topic": "Geometry",
+    "subtopic": "Area & Perimeter",
+    "difficulty": "easy",
+    "question": "A trapezoid has parallel sides of length 7 and 14 and a height of 5. What is its area?",
+    "options": [
+      "A. 10.5",
+      "B. 105",
+      "C. 35",
+      "D. 98",
+      "E. 52.5"
+    ],
+    "correct": "E",
+    "explanation": "Area = ½(b₁+b₂)·h = ½(7+14)·5 = 52.5. Forgetting the ½ gives 105.",
+    "tags": [
+      "geometry",
+      "area",
+      "composite"
+    ]
+  },
+  {
+    "id": "qr_eng_00002",
+    "topic": "Probability & Statistics",
+    "subtopic": "Counting & Combinatorics",
+    "difficulty": "easy",
+    "question": "How many distinct handshakes occur if 5 people each shake hands with every other person exactly once?",
+    "options": [
+      "A. 10",
+      "B. 5",
+      "C. 12.5",
+      "D. 20",
+      "E. 25"
+    ],
+    "correct": "A",
+    "explanation": "Each handshake is a pair: C(5,2) = 5·4/2 = 10. Counting ordered pairs (5·4) double-counts each handshake.",
+    "tags": [
+      "combinatorics",
+      "permutations",
+      "combinations"
+    ]
+  },
+  {
+    "id": "qr_eng_00003",
+    "topic": "Applied Mathematics",
+    "subtopic": "Percentages",
+    "difficulty": "medium",
+    "question": "A jacket priced at $40 is discounted 10%, and then 8% sales tax is applied to the discounted price. What is the final cost?",
+    "options": [
+      "A. $36.00",
+      "B. $19.44",
+      "C. $38.88",
+      "D. $39.20",
+      "E. $40.20"
+    ],
+    "correct": "C",
+    "explanation": "Discounted price = $40·(1−10/100) = $36. Add tax: ·(1+8/100) = $38.88. Combining into a single (10−8)% change is invalid.",
+    "tags": [
+      "percent",
+      "discount",
+      "applied"
+    ]
+  },
+  {
+    "id": "qr_eng_00004",
+    "topic": "Probability & Statistics",
+    "subtopic": "Probability",
+    "difficulty": "hard",
+    "question": "A bag has 2 red and 6 green marbles. Two are drawn without replacement. What is the probability that at least one is red?",
+    "options": [
+      "A. 13/28",
+      "B. 15/28",
+      "C. 1/28",
+      "D. 1/2",
+      "E. 1/4"
+    ],
+    "correct": "A",
+    "explanation": "P(at least one red) = 1 − P(no red) = 1 − [6/8 · 5/7] = 1 − 15/28 = 13/28.",
+    "tags": [
+      "probability",
+      "without-replacement"
+    ]
+  },
+  {
+    "id": "qr_eng_00005",
+    "topic": "Algebra",
+    "subtopic": "Word Problems & Systems",
+    "difficulty": "hard",
+    "question": "A father is currently 4 times as old as his son. In 4 years, he will be 2 times as old as his son. How old is the son now?",
+    "options": [
+      "A. 4 years",
+      "B. 8 years",
+      "C. 2 years",
+      "D. 1 years",
+      "E. 6 years"
+    ],
+    "correct": "C",
+    "explanation": "Let the son be B. Father = 4B. In 4 years: 4B+4 = 2(B+4) → 4B+4 = 2B+8 → 2B = 4 → B = 2. (Father is now 8.)",
+    "tags": [
+      "algebra",
+      "systems",
+      "word-problem"
+    ]
+  },
+  {
+    "id": "qr_eng_00016",
+    "topic": "Trigonometry",
+    "subtopic": "Right-Triangle Trigonometry",
+    "difficulty": "hard",
+    "question": "From a point 10 meters from the base of a tower, the angle of elevation to the top is 30°. What is the height of the tower?",
+    "options": [
+      "A. 10",
+      "B. 20√3",
+      "C. 10√2",
+      "D. 10√3",
+      "E. 3.33√3"
+    ],
+    "correct": "E",
+    "explanation": "tan(30°) = height/10. tan30° = 1/√3, so height = 10/√3 = 3.33√3. Mixing up tan30° and tan60° is the trap.",
+    "tags": [
+      "trig",
+      "SOHCAHTOA",
+      "special-angles"
+    ]
+  }
+]
